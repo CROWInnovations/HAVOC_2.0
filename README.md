@@ -7,12 +7,14 @@
 
   # HAVOC 2.0 — RedTeam Adversary Simulation & C2 Framework
 
-  **Maintained & Upgraded by:** [CROWinnovations.com](https://CROWinnovations.com) &nbsp;|&nbsp; **Compiler Support:** `GCC 10–16` & `MinGW-w64` &nbsp;|&nbsp; **License:** [GPL-3.0](./LICENSE)
+  **Maintained & Upgraded by:** [CROWinnovations.com](https://CROWinnovations.com) &nbsp;|&nbsp; **Compiler Support:** `GCC 10–16` & `MinGW-w64` &nbsp;|&nbsp; **License:** [Free Non-Commercial](./LICENSE)
 </div>
 
 ![HAVOC 2.0 Banner](assets/havoc_2_banner.svg)
 
 **HAVOC 2.0** is an upgraded, modern, and malleable post-exploitation Command and Control (C2) and adversary simulation framework maintained by **[CROW Innovations](https://CROWinnovations.com)**. Built for Red Team operations, endpoint telemetry verification, and detection/logging gap analysis, HAVOC 2.0 modernizes the upstream Havoc C2 framework so the **C++20 Qt Operator Client**, **Go Teamserver**, and **Demon Implant (`x64`/`x86` EXE, Reflective DLL, and Raw Shellcode)** compile cleanly out-of-the-box on modern Linux distributions shipping **GCC 13, 14, 15, and 16** and current **MinGW-w64** cross-compilers.
+
+> **Non-Commercial Use Only:** Provided free of charge strictly for personal, educational, academic research, and internal non-commercial security testing/defensive telemetry validation under the [CROW INNOVATIONS Non-Commercial Software License](./LICENSE). Commercial use, paid consulting/penetration testing engagements, MSSP offerings, or commercial redistribution is prohibited without prior written approval.
 
 ---
 
@@ -105,12 +107,13 @@ chmod +x test-gcc-compatibility.sh
 
 ---
 
-## 5. GPL-3.0 Licensing, Original Creator Credit & Modification Notice
+## 5. License, Non-Commercial Terms & Original Creator Credit
 
-This repository is licensed under the **GNU General Public License v3.0 ([`LICENSE`](./LICENSE))** in full compliance with **GPL-3.0 Section 5** (Conveying Modified Source Versions):
+Licensed under the **[CROW INNOVATIONS Non-Commercial Software License](./LICENSE)**:
 
-- **Original Creator & Upstream Repository:** Created by **[C5pider](https://github.com/C5pider)** and the **[HavocFramework](https://github.com/HavocFramework/Havoc)** contributors (full upstream acknowledgments in [`CREDITS.md`](./CREDITS.md)).
-- **Modifications & Date (`GPL-3.0 Section 5a`):** Modified by **[CROW Innovations](https://CROWinnovations.com)** (`July 2026 – November 2026`) in [`CROWInnovations/HAVOC_2.0`](https://github.com/CROWInnovations/HAVOC_2.0) to add GCC 13–16 and modern `mingw-w64` cross-compilation compatibility, Qt5/Qt6 C++20 CMake support, automated dependency hydration, and GCC 10–16 / Demon compilation verification scripts.
+- **Permitted (Free Non-Commercial Applications):** Personal lab research, educational use, academic security research, and internal non-commercial defensive telemetry validation.
+- **Prohibited Without Written Approval:** Commercial products/services, paid consulting or commercial penetration testing engagements, Managed Security Service Provider (MSSP) offerings, fee-based training, resale, or commercial redistribution. Inquiries: [https://CROWinnovations.com](https://CROWinnovations.com).
+- **Original Creator & Upstream Acknowledgments:** Based on work originally created by **[C5pider](https://github.com/C5pider)** and the **[HavocFramework](https://github.com/HavocFramework/Havoc)** contributors (upstream acknowledgments in [`CREDITS.md`](./CREDITS.md)); upgraded and maintained by **[CROW Innovations](https://CROWinnovations.com)** in [`CROWInnovations/HAVOC_2.0`](https://github.com/CROWInnovations/HAVOC_2.0) for GCC 13–16, modern `mingw-w64`, Qt5/Qt6 C++20 CMake, automated dependency hydration, and multi-compiler verification.
 - **Full Operator & Developer Wiki:** [`WIKI.MD`](./WIKI.MD)
 
-> **AUTHORIZED USE DISCLAIMER:** HAVOC 2.0 is provided `"AS IS"` without warranty of any kind (per GPL-3.0 Sections 15–16) strictly for authorized adversary simulation, Red Team engagements, defensive telemetry validation, and security research. Users are solely responsible for obtaining explicit written authorization prior to testing any system or network.
+> **AUTHORIZED USE DISCLAIMER:** HAVOC 2.0 is provided `"AS IS"` without warranty of any kind strictly for authorized non-commercial adversary simulation, defensive telemetry validation, and security research. Users are solely responsible for obtaining explicit written authorization prior to testing any system or network.
